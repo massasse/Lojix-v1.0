@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
+import { IoExit } from "react-icons/io5";
 import { supabase } from "../../lib/supabase";
 
 import {
@@ -111,7 +112,7 @@ function NavBar() {
           ))}
         </nav>
 
-        <button type="button" onClick={async()=>{await supabase.auth.signOut(); navigate("/");}} style={{border:0,background:"transparent",color:"#fff",padding:12,cursor:"pointer"}}>Terminar sessão</button>
+        <button type="button" onClick={async()=>{await supabase.auth.signOut(); navigate("/");}} style={{border:0,background:"#dc2626",color:"#fff",padding:12,cursor:"pointer",borderRadius:"8px",display:"flex",alignItems:"center",gap:8,fontWeight:"bold"}}><IoExit style={{fontSize:"22px"}}/> Terminar sessão</button>
         <div className="sidebarFooter">
           <span>LOJIX · Gestão de Vendas</span>
         </div>

@@ -674,7 +674,7 @@ function Caixa() {
           </div>
 
           <div className="CardCaixa">
-            <p>Por Receber</p>
+            <p>Recebimento de Fiados</p>
             <strong>{formatarMT(totalFiadosRecebidos)}</strong>
           </div>
 

@@ -434,6 +434,7 @@ align-items: center;
 
 /* Formulário e campos do modal. */
 .modalVenda form {
+  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 12px;
